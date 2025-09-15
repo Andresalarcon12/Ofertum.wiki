@@ -9,5 +9,5 @@ Ofertum es una aplicación web en la cual se agregan productos con descuentos en
 
 ## Páginas
 - **[Entregable](https://github.com/Andresalarcon12/Ofertum/wiki/Entregable)**
-- **[Guía de estilo de programación]()**
+- **[Guía de estilo de programación](https://github.com/Andresalarcon12/Ofertum/wiki/Guía-de-estilo-de-programación)**
 - **[Reglas de programación]()**
