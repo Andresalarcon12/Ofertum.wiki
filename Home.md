@@ -5,7 +5,8 @@
 - Andrés Alarcón
 
 ## Descripción
-Ofertum es una aplicación web en la cual se agregan productos con descuentos en distintas tiendas. Ofertum ofrece un sitio centralizado donde se pueden encontrar los productos, separados por categorías, para poder acceder a todas las posibles ofertas de algún producto.
+Ofertum es una aplicación web para centralizar y publicar ofertas de productos provenientes de distintas tiendas. Cada producto muestra su precio base, precio con oferta, % de descuento, características, imagen, la tienda y un enlace externo hacia la oferta original.
+La plataforma incorpora un flujo de propuestas moderado: los clientes pueden proponer nuevos productos. Además, los usuarios pueden valorar y reseñar productos.
 
 ## Páginas
 - **[Entregable](https://github.com/Andresalarcon12/Ofertum/wiki/Entregable)**
